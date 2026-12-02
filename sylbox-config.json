@@ -1,1 +1,36 @@
-{"apkUrl":"https://github.com/carrybit-dev/sylbox/releases/download/v1.0.31/Sylbox-v31.apk","intro":{"introDb":"https://api.theintrodb.org/v3/media"},"latestVersion":"1.0.31","providers":{"bdix":{"hosts":["https://movie.ctgfun.com","https://media.ctgfun.com","https://ftp.ctgfun.com","http://103.203.93.4","http://103.203.93.3"],"indexUrl":"https://raw.githubusercontent.com/carrybit-dev/sylbox/main/sylbox-index.json"},"moviebox":{"apiBase":"https://h5-api.aoneroom.com","h5Base":"https://h5.aoneroom.com","webBase":"https://movieboxonline.net"},"rivo":{"baseUrl":"https://f.rivo.st","referer":"https://f.rivo.st/"}},"subtitles":{"vdrkMovie":"https://sub.vdrk.site/v1/movie/{tmdbId}","vdrkTv":"https://sub.vdrk.site/v1/tv/{tmdbId}/{season}/{episode}"},"tmdbBaseUrl":"https://sylbox-tmdb.fardintareque850.workers.dev"}
+{
+  "apkUrl": "https://github.com/carrybit-dev/sylbox/releases/download/v1.0.33/Sylbox-v33.apk",
+  "intro": {
+    "introDb": "https://api.theintrodb.org/v3/media"
+  },
+  "latestVersion": "1.0.33",
+  "providers": {
+    "bdix": {
+      "hosts": [
+        "https://movie.ctgfun.com",
+        "https://media.ctgfun.com",
+        "https://ftp.ctgfun.com",
+        "http://103.203.93.4",
+        "http://103.203.93.3"
+      ],
+      "indexUrl": "https://raw.githubusercontent.com/carrybit-dev/sylbox/main/sylbox-index.json"
+    },
+    "movenerds": {
+      "baseUrl": "https://api.movenerds.space"
+    },
+    "moviebox": {
+      "apiBase": "https://h5-api.aoneroom.com",
+      "h5Base": "https://h5.aoneroom.com",
+      "webBase": "https://movieboxonline.net"
+    },
+    "rivo": {
+      "baseUrl": "https://f.rivo.st",
+      "referer": "https://f.rivo.st/"
+    }
+  },
+  "subtitles": {
+    "vdrkMovie": "https://sub.vdrk.site/v1/movie/{tmdbId}",
+    "vdrkTv": "https://sub.vdrk.site/v1/tv/{tmdbId}/{season}/{episode}"
+  },
+  "tmdbBaseUrl": "https://sylbox-tmdb.fardintareque850.workers.dev"
+}
