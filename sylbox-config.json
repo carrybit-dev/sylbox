@@ -18,6 +18,10 @@
     "movenerds": {
       "baseUrl": "https://api.movenerds.space"
     },
+    "net79": {
+      "baseUrl": "https://net79.cc",
+      "embedTmdb": "https://net79.cc/api/embed-tmdb/{tmdbId}"
+    },
     "moviebox": {
       "apiBase": "https://h5-api.aoneroom.com",
       "h5Base": "https://h5.aoneroom.com",
@@ -30,7 +34,8 @@
   },
   "subtitles": {
     "vdrkMovie": "https://sub.vdrk.site/v1/movie/{tmdbId}",
-    "vdrkTv": "https://sub.vdrk.site/v1/tv/{tmdbId}/{season}/{episode}"
+    "vdrkTv": "https://sub.vdrk.site/v1/tv/{tmdbId}/{season}/{episode}",
+    "bright67": "https://subs.bright67.online/search?id={tmdbId}"
   },
   "tmdbBaseUrl": "https://sylbox-tmdb.fardintareque850.workers.dev"
 }
